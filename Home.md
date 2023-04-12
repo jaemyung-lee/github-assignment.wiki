@@ -1,5 +1,6 @@
 ### Welcome to ACIT Travel Centre
 ### Today, we would like to introduce the most popular cities in Japan to you
+### The rest of the wiki pages show a name and picture of food tourists must have in each different city.
 
 Fukuoka is the capital city of Fukuoka Prefecture in Japan. It is located on the northern shore of the island of Kyushu and is the largest city in the prefecture. Fukuoka is known for its food, beaches, and vibrant nightlife. 
 
